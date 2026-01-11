@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison du Vin – Collection Prestige</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; color: #f5f2ec; background: #0f0b08; }
+    a { color: inherit; text-decoration: none; }
+
+    /* NAV */
+    header { background: rgba(15,11,8,0.85); padding: 18px 70px; position: fixed; width: 100%; top: 0; z-index: 10; border-bottom: 1px solid rgba(255,255,255,.08); }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    nav strong { letter-spacing: 2px; font-size: 14px; }
+    nav ul { list-style: none; display: flex; gap: 30px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; opacity: .85; }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(rgba(15,11,8,.75), rgba(15,11,8,.85)),
+        url('https://images.unsplash.com/photo-1510627498534-cf7e9002facc?auto=format&fit=crop&w=1800&q=80') center/cover;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      padding: 140px 90px;
+      gap: 70px;
+    }
+    .hero em { letter-spacing: 3px; font-size: 13px; text-transform: uppercase; opacity: .7; }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: 68px; line-height: 1.1; margin: 28px 0; }
+    .hero p { max-width: 460px; font-size: 16px; opacity: .9; line-height: 1.8; }
+
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; align-items: end; }
+    .card { background: #120e0b; border-radius: 6px; overflow: hidden; border: 1px solid rgba(255,255,255,.06); }
+    .card img { width: 100%; height: 360px; object-fit: cover; }
+    .card span { display: block; padding: 16px; font-size: 14px; letter-spacing: 1px; }
+
+    /* SECTION */
+    section { padding: 120px 90px; }
+    .section-dark { background: #120e0b; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    h2 { font-family: 'Playfair Display', serif; font-size: 44px; margin-bottom: 24px; }
+
+    .list { display: grid; gap: 18px; }
+    .pill { border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 12px 26px; display: inline-block; width: fit-content; font-size: 14px; letter-spacing: 1px; }
+
+    /* CONTACT */
+    .contact-box { background: rgba(255,255,255,.05); padding: 48px; border-radius: 8px; border: 1px solid rgba(255,255,255,.08); }
+    .contact-box p { margin-bottom: 14px; font-size: 15px; }
+
+    footer { background: #090604; padding: 24px 70px; text-align: center; font-size: 13px; opacity: .6; letter-spacing: 1px; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding: 120px 30px; }
+      .cards { grid-template-columns: 1fr; }
+      section { padding: 90px 30px; }
+      header { padding: 16px 30px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <strong>MAISON DU VIN</strong>
+    <ul>
+      <li>Accueil</li>
+      <li>Collection</li>
+      <li>Savoir‑faire</li>
+      <li>Dégustation</li>
+      <li>Sur‑mesure</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <em>Collection Prestige</em>
+    <h1>L'Art du Vin<br>à la Française</h1>
+    <p>Une sélection raffinée de vins d’exception, née du terroir, du temps et du savoir‑faire. Chaque bouteille raconte une histoire, chaque dégustation devient un moment unique.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1514361892635-eae32a3b9c1e?auto=format&fit=crop&w=800&q=80" />
+      <span>Grands Crus & Millésimes</span>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1516594798947-e65505dbb29d?auto=format&fit=crop&w=800&q=80" />
+      <span>Dégustation Privée</span>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=800&q=80" />
+      <span>Art de Vivre & Accords</span>
+    </div>
+  </div>
+</section>
+
+<section class="section-dark">
+  <div class="grid-2">
+    <div>
+      <h2>Nos collections</h2>
+      <div class="list">
+        <span class="pill">Vins rouges de caractère</span>
+        <span class="pill">Vins blancs & effervescents</span>
+        <span class="pill">Spiritueux & éditions limitées</span>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1000&q=80" style="width:100%; border-radius:8px" />
+  </div>
+</section>
+
+<section>
+  <div class="grid-2">
+    <div>
+      <h2>Nos valeurs</h2>
+      <div class="list">
+        <span class="pill">Authenticité du terroir</span>
+        <span class="pill">Excellence & savoir‑faire</span>
+        <span class="pill">Expérience de dégustation sur‑mesure</span>
+      </div>
+    </div>
+    <div class="contact-box">
+      <h2>Contact & dégustation</h2>
+      <p>📞 +33 1 23 45 67 89</p>
+      <p>✉️ contact@maisondvin.com</p>
+      <p>📍 Paris · Bordeaux · Lyon</p>
+      <p>🍷 Dégustations privées sur rendez‑vous</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 MAISON DU VIN — Collection Prestige
+</footer>
+
+</body>
+</html>
